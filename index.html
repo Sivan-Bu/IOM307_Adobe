@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f3"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Trust in Practice. Explore a proposed Adobe campaign through creator rights, enterprise governance and public scrutiny. An independent IOM307 academic project.">
+<title>Trust in Practice — A creative AI campaign proposal for Adobe</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 32'%3E%3Cpath fill='%23e53217' d='M7 4h7L7 28H0zM17 4h7l-7 24h-7zM27 4h7l-7 24h-7z'/%3E%3C/svg%3E">
+<style>:root{--ink:#1b1917;--paper:#fbf9f4;--sand:#f0ece3;--line:#c9c4b9;--red:#c0331c;--accent:#f54a2e;--head:74px;--edge:6vw;--ser:Georgia,'Times New Roman',serif;--ease:cubic-bezier(.22,.72,.23,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}img,svg,video{display:block;max-width:100%}p,dl,dd,blockquote,h1,h2,h3,h4{margin:0}h1,h2,h3,blockquote,.brand{font:400 1em/1.02 var(--ser);letter-spacing:-.048em;text-wrap:balance}
+button,a,input,select,summary{font:inherit;color:inherit;cursor:pointer}input,select{min-width:0}a{text-decoration:none}button{border:0;background:none;text-align:inherit;padding:0}button:disabled{cursor:default;opacity:.5}button,a,summary{touch-action:manipulation}a,button{transition:color .2s,background .2s,border-color .2s,transform .3s var(--ease)}:focus-visible{outline:3px solid #338cf4;outline-offset:4px}
+[hidden]{display:none!important}::selection{background:#ffc4ab;color:#29170c}.skip{position:fixed;left:15px;top:-120px;background:white;padding:10px;z-index:200}.skip:focus{top:15px}
+.wrap{width:min(1460px,100% - var(--edge)*2);margin:auto}.space{padding-block:clamp(64px,7.5vw,124px)}.tinted{background:var(--sand)}
+.between,.bar,.brand,.actions,.headerActions,.switcher,.turn,.visualHead,.filters,.tools,.modalHead,.steps,.tabs,.timeline,.kicker,.eyebrow,.pill,.filmLink,.round,.play,#slides,nav{display:flex;align-items:center}
+.between,.bar,.switcher,.tools,.modalHead,.visualHead{justify-content:space-between;gap:16px}
+header{height:var(--head);position:sticky;top:0;z-index:20;background:var(--paper);box-shadow:0 1px 0 #221f1819}.bar{height:100%}.brand{font-style:italic;font-size:clamp(21px,1.78vw,29px);letter-spacing:-.058em;white-space:nowrap;gap:13px}.brand i{transform:skew(-18deg);width:6px;height:18px;background:var(--red);box-shadow:8px 0 currentColor,16px 0 currentColor;margin:0 17px 0 3px}
+nav{gap:clamp(20px,2.4vw,48px)}nav a,.pill,.filmLink,.underline,#slides button,.tabs button,.steps button,.timeline button{font-weight:600;font-size:14px;letter-spacing:.005em;line-height:1.4}
+nav a{padding:15px 0;position:relative}nav a:hover,nav [aria-current]{color:var(--red)}nav [aria-current]:after{content:'';height:2px;position:absolute;bottom:7px;left:0;right:0;background:currentColor}
+#menu{display:none}#readProgress{width:0;height:2px;background:var(--accent);position:absolute;bottom:-1px}
+.pill,.round,.filmLink{gap:12px;justify-content:center;flex-shrink:0}.pill{display:inline-flex;border-radius:60px;min-height:50px;padding:14px 24px;background:var(--ink);color:#fff;white-space:nowrap}
+.small{min-height:41px;padding:10px 19px;font-size:13px}.pill span:last-child:not(.play){font:20px/1 Arial}.pill.red{background:#d9321d}.pill:hover:not(:disabled){background:var(--red);transform:translateY(-2px)}.pill.red:hover{background:#ba230d}.play:before{content:'';display:block;border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:2px}
+header .play:before{border-width:5px 0 5px 8px;border-style:solid;border-color:transparent transparent transparent currentColor}
+.actions{flex-wrap:wrap;gap:16px 26px}.round{border:1px solid #7776;width:44px;height:44px;border-radius:50%;font:22px/1 Arial}.round:hover{background:var(--ink);color:white}.underline{display:inline-block;padding-block:5px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.underline:hover{color:var(--red)}
+.kicker,.mono,.eyebrow,dt,.visualHead,.branchGrid span,#layers span,.turn span{font:600 11px/1.45 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.cover,.front{position:relative;color:white}.cover{background:#15100e;isolation:isolate;overflow:hidden}#shots,#shots img,#shots:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1}#shots img{object-fit:cover;object-position:60% 42%;opacity:0;transition:opacity .85s var(--ease)}#shots img.active{opacity:1}#shots:after{content:'';z-index:0;background:linear-gradient(0deg,rgba(14,7,3,.72),transparent 25%),linear-gradient(90deg,#0a070553 0%,#10070136 32%,transparent 63%)}
+.front{display:flex;flex-direction:column;justify-content:center;min-height:clamp(615px,min(53vw,calc(100svh - var(--head))),910px);padding:clamp(56px,5vw,88px) 0 130px}
+.kicker{gap:11px;font-size:11px;letter-spacing:.15em}.kicker i,.eyebrow:before{content:'';background:var(--accent);width:30px;height:2px}.opening{animation:rise .8s var(--ease)}h1{font-size:clamp(92px,9.2vw,156px);letter-spacing:-.06em;line-height:.89;margin:clamp(28px,2.4vw,44px) 0 26px}h1 em{font-weight:400;letter-spacing:-.065em}h1 span{color:var(--accent)}.opening p{font-size:clamp(17px,1.35vw,22px);max-width:24em;color:#fff9f0;line-height:1.48;min-height:3em;text-wrap:pretty}
+.opening .actions{margin-top:30px;gap:32px}.filmLink .play{height:32px;width:32px;border:1px solid #fffa;border-radius:50%;justify-content:center}.filmLink .play:before{border-left-width:8px;border-top-width:5px;border-bottom-width:5px}.filmLink:hover .play{background:white;color:black}.switcher{position:absolute;inset:auto 0 0;min-height:96px;border-top:1px solid #fff5}
+#slides{align-self:stretch;gap:clamp(26px,4vw,72px)}#slides button{color:#eee3d8;position:relative;align-self:stretch;font-size:15px}#slides span{font:12px 'Courier New',monospace;letter-spacing:.08em;margin-right:11px}
+#slides [aria-pressed=true],#slides button:hover{color:white}#slides button:before{position:absolute;content:'';height:3px;left:0;top:-2px;width:0;background:var(--accent);transition:width .4s}#slides [aria-pressed=true]:before{width:100%}.turn{gap:10px}.turn .round{border-color:#fffa}.turn .round:hover{background:white;color:black}.turn span{margin-right:14px}
+.eyebrow{gap:12px;color:var(--red)}.eyebrow:before{background:currentColor;width:24px}.intro{display:grid;grid-template-columns:1.4fr 1fr;gap:6%;align-items:end;margin:24px 0 clamp(34px,4vw,64px)}
+h2{font-size:clamp(54px,5.7vw,98px);line-height:.99}h2 em,h3 em{font-weight:normal}.intro p,.side p,.targets p,.process p,#phase p,.programme p,.dialogCopy p{color:#534e48;text-wrap:pretty}.intro p{font-size:clamp(17px,1.25vw,21px);max-width:31em;padding-bottom:4px}
+h3{font-size:clamp(32px,3vw,54px)}.tabs,.steps{border-bottom:1px solid var(--line);justify-content:flex-start;gap:clamp(32px,5vw,84px)}
+.tabs button,.timeline button,.steps button{padding:12px 0 18px;position:relative;font-size:16px}.tabs button:after,.steps button:after,.timeline button:after{position:absolute;content:'';bottom:-1px;left:0;right:0;height:3px;background:transparent}
+.tabs button[aria-pressed=true]:after,.steps button[aria-pressed=true]:after,.timeline button[aria-pressed=true]:after{background:var(--accent)}.tabs button:hover,.timeline button:hover{color:var(--red)}
+#audienceBody{display:grid;grid-template-columns:1.08fr 1fr;gap:6%;align-items:center;padding-top:35px;--tone:#a93824;--bg:#eedcd0;--deep:#953a2d}
+#audienceBody[data-road="1"]{--tone:#254961;--bg:#dbe5ec;--deep:#223e54}#audienceBody[data-road="2"]{--tone:#115c51;--bg:#d5e3dc;--deep:#154d41}
+#visual,.expanded{position:relative;background:radial-gradient(ellipse at 45% 23%,#fff8,transparent 74%),var(--bg);padding:24px;color:var(--deep);overflow:hidden}
+.visualHead{position:absolute;top:20px;left:25px;right:20px;z-index:1}.visualHead .round{background:#fff9;border-color:#fff}.visualHead .round:hover{background:#fff;color:black}
+#interactive{padding:60px 0 4px;container-type:inline-size}
+#interactive>div{height:clamp(290px,25vw,410px);display:flex;align-items:center;justify-content:center;perspective:1100px}.paper{position:relative;background:#fffaf1;box-shadow:0 20px 40px -14px #55251362,0 3px 6px #2912050d;padding:4%;width:min(80%,28vw,378px);transform:rotate(-3deg);transition:transform .65s var(--ease)}
+.paper:focus-within,.paper:hover{transform:rotate(0deg)}.paper .mono{font-size:10px;padding-top:5%;color:#583e30}.compare{position:relative;aspect-ratio:1.1;--split:53%;cursor:ew-resize}.compare img,.compare input{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.compare input{appearance:none;margin:0;z-index:2;opacity:0;cursor:ew-resize;touch-action:pan-y}.compare input::-webkit-slider-thumb{appearance:none;width:1px;height:100%}.compare:focus-within{outline:3px solid #1265c3}#treatment{clip-path:inset(0 0 0 var(--split))}.divider{position:absolute;left:var(--split);top:0;height:100%;width:2px;background:white;display:grid;align-items:center}.divider span{width:40px;height:40px;margin-left:-19px;background:#fff;color:#1d1915;border-radius:50%;font:22px/40px Arial;text-align:center;box-shadow:0 2px 8px #2223}
+#hint{text-align:center;line-height:1.4;font-size:14px;font-weight:500;margin:33px auto 0;max-width:32em}
+#layers{flex-direction:column;transform-style:preserve-3d;gap:14px}#layers button{color:#243749;box-shadow:0 6px 0 #96b0bd,0 15px 20px #132f4c30;width:min(83%,390px);border:1px solid #fff9;padding:26px 8%;display:flex;align-items:center;background:linear-gradient(133deg,#fff,#dfe9ee);border-radius:6px;transform:rotateX(32deg) rotateZ(-8deg);gap:16px;font-size:clamp(16px,1.3vw,22px);font-weight:600}
+#layers [aria-pressed=true],#layers button:hover{background:#203f58;color:white;transform:translate3d(1%,-5px,30px) rotateX(20deg) rotateZ(-8deg);box-shadow:0 6px #142a37,0 21px 24px #203f5836}
+#branches{flex-direction:column;width:min(100%,500px);margin:auto}#branches svg{height:76px;width:100%}.branchGrid{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6%}.node,.branchGrid button{padding:22px;background:#fffdf5;box-shadow:0 20px 36px -12px #14443933;font:clamp(19px,1.7vw,26px) var(--ser);text-align:center;letter-spacing:-.025em}.branchGrid button span{display:block;margin-bottom:10px}.branchGrid [aria-pressed=true],.branchGrid button:hover{background:#154d41;color:white}.node{border-radius:50px;padding:17px 32px}
+.side .eyebrow{color:var(--tone)}.side h3{font-size:clamp(39px,3.4vw,65px);margin:19px 0 24px;max-width:17em}.side h3 em{color:var(--tone)}.side p{font-size:17px;max-width:34em;margin:18px 0 8px}
+#roadRef{color:var(--tone)}.side .actions{margin-top:30px}.side .pill{background:var(--deep)}#decision{display:flex;flex-wrap:wrap;gap:8px}#decision button{font-size:14px;font-weight:600;padding:10px 16px;border:1px solid var(--line);border-radius:30px}#decision [aria-pressed=true],#decision button:hover{background:var(--bg);color:var(--deep);border-color:var(--tone)}
+.chart,.targets,.cinema{display:grid;grid-template-columns:1.22fr 1fr;gap:6%;align-items:center}
+.chart{background:var(--paper);padding:clamp(26px,3.7vw,64px)}#segments{display:flex;height:65px;margin:28px 0;gap:2px}#segments button{background:var(--paint);color:white;display:flex;justify-content:center;align-items:center;font-weight:600;font-size:clamp(13px,1.35vw,22px);flex-basis:0}#segments button:hover,#segments [aria-pressed=true]{transform:translateY(-6px)}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.legend button{font-size:14px;text-align:left;line-height:1.3;padding:6px 0;display:flex;align-items:center;gap:9px}.legend button:before{content:'';height:10px;width:10px;background:var(--paint);flex:none}.legend [aria-pressed=true]{text-decoration:underline;text-underline-offset:4px}
+.chartNote{border-left:1px solid var(--line);padding-left:12%}.chartNote strong,#ratio{font:clamp(64px,6vw,112px)/1 var(--ser);letter-spacing:-.06em}.chartNote b{display:block;font:26px/1.2 var(--ser);margin:14px 0 8px}#insight{color:#59524d;max-width:27em;min-height:4.7em}.note,#count,footer p,footer .between:last-child{font-size:14px;color:#5e574e;line-height:1.55}.note{margin-top:16px}
+.tools{margin-top:64px;flex-wrap:wrap}.filters,.compareTools>div{display:flex;gap:10px}.filters input,.filters select,#question{border:1px solid #bbb6ae;background:transparent;padding:11px 15px;color:inherit;border-radius:3px;min-height:46px}.filters input{width:210px;cursor:text}.compareTools{margin:18px 0 12px}.refRow{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line)}.refRow:last-child{border-bottom:1px solid var(--line)}
+.refRow>button{flex:1;display:grid;grid-template-columns:70px 1fr 24% 25px;align-items:center;gap:20px;padding-block:22px}.refRow>button:hover{color:var(--red)}.refRow strong{font:clamp(20px,1.7vw,30px) var(--ser);letter-spacing:-.025em}.refRow small{font-size:13px}.refRow .mono{color:var(--red)}.refRow label{display:flex;gap:6px;align-items:center;cursor:pointer;font-size:13px;padding:8px}input[type=checkbox]{accent-color:var(--red);height:18px;width:18px;flex:none}
+.night,footer{background:#1c1b19;color:#faf7ef;--line:#ffffff3d}.night .eyebrow,.night .intro em{color:#ff9778}.night .intro p,.night dd,.night .process p,.night details p,footer p,footer .between:last-child{color:#d5d0c9}.night button:hover,footer .underline:hover{color:#ffa184}
+.case{display:grid;grid-template-columns:1fr 1.12fr;gap:6%;margin:40px 0}.docket{padding:20px 0}.docket .mono,.process .mono,.night dt{color:#ff9778}.docket h3,.process h3{margin:22px 0;font-size:clamp(29px,2.45vw,45px)}.night dt{margin:18px 0 4px}
+#caseRefs{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}#caseRefs button{border:1px solid var(--line);border-radius:4px;font-size:14px;padding:9px 12px}.process{background:#2b2926;padding:clamp(24px,3vw,52px);display:flex;flex-direction:column}.steps{justify-content:space-between;gap:8px}.steps button{font-size:14px;padding:0 0 13px}.process .between{margin-top:auto}.callout{border-left:2px solid #f35438;padding-left:16px;margin:25px 0}.callout p{margin-top:6px}.night .pill{background:var(--paper);color:var(--ink)}.night .pill:hover:not(:disabled){background:#ffae8b;color:var(--ink)}details{border-block:1px solid var(--line)}summary{padding:20px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}summary::-webkit-details-marker{display:none}summary:after{content:'+';font:25px Arial}details[open]>summary:after{content:'−'}details[open]{padding-bottom:25px}details p+p{margin-top:12px}#local{margin-top:18px}#local .actions{margin-top:10px}#question{flex:1;min-width:min(250px,100%);cursor:text}#question::placeholder{color:#c8c3bb}
+.cinema{gap:0;grid-template-columns:1.55fr 1fr;background:#231f1d;color:white}#poster{position:relative;align-self:stretch}#poster img{width:100%;height:100%;object-fit:cover}.bigPlay{display:grid;place-items:center;background:var(--paper);color:black;width:72px;height:72px;border-radius:50%;position:absolute;inset:0;margin:auto;transition:.3s}.bigPlay .play:before{border-width:10px 0 10px 16px}#poster:hover .bigPlay{transform:scale(1.1);color:white;background:var(--red)}.programme{padding:clamp(22px,3.3vw,56px)}.programme button[data-film]{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;border-bottom:1px solid #fff4;padding:18px 0;font:clamp(21px,1.7vw,29px) var(--ser);letter-spacing:-.035em}.programme button:hover{color:#ffaf91}.programme small{font:13px Arial;white-space:nowrap}.programme p{color:#e6ddd1;font-size:15px;margin:18px 0 10px}.programme .mono{color:#ff9778}
+.downloads,#prints{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5%;margin:28px 0 46px}.downloads figure{margin:0}.downloads button,#prints button{display:block;background:#f3e1d6;padding:10%;width:100%;overflow:hidden}.downloads figure:nth-child(2) button{background:#dee5ea}.downloads figure:nth-child(3) button{background:#d8e7df}.downloads img,#prints img{box-shadow:0 10px 30px #21170b22;transition:.4s var(--ease);width:100%}.downloads button:hover img,#prints button:hover img{transform:translateY(-4px) rotate(-2deg)}figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0;font-weight:bold;flex-wrap:wrap}figcaption a{white-space:nowrap}.extras{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:start}.extras details{border-bottom:0}#checks,#challenges{margin:20px 0}#checks label,#challenges button{display:flex;gap:10px;align-items:center;padding:13px 8px;width:100%;border-top:1px solid var(--line);cursor:pointer}#challenges [aria-pressed=true]{background:#17493f;color:white}#checkHint,#answer{margin:10px 0 18px;color:#544f49}blockquote{font-size:24px;line-height:1.35;letter-spacing:-.025em;margin:16px 0 24px}
+#prints{grid-template-columns:repeat(4,1fr);margin:0}#prints button{background:var(--sand);font-size:14px}#prints img{margin-bottom:16px}
+.timeline{justify-content:space-between;gap:8px;border-bottom:1px solid var(--line)}#phase{display:flex;gap:30px;align-items:baseline;margin:28px 0 54px}#phase b{font:27px var(--ser);min-width:32%}.targets{grid-template-columns:1fr 1fr;align-items:start;margin-bottom:45px}.targets h3{margin-bottom:20px}.outcomes div,.simulation label{display:flex;justify-content:space-between;gap:15px;align-items:center}.outcomes{margin:28px 0}.outcomes div{border-block-end:1px solid var(--line);padding:13px 0}.outcomes dt{font-size:15px;letter-spacing:0;text-transform:none}.outcomes dd{font:26px var(--ser);white-space:nowrap}.targets details{border:none;margin-top:14px}.simulation{background:var(--paper);padding:clamp(24px,3.7vw,64px)}.simulation .between{margin:22px 0 32px}.simulation label{font-weight:bold}.simulation output{font:24px var(--ser)}#ratio{color:var(--red)}.simulation input{accent-color:var(--red);width:100%;margin:14px 0 24px}.simulation .underline{margin-top:12px}
+footer{padding:54px 0}footer p{max-width:770px;margin:28px 0}footer .between:last-child{padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
+dialog{border:0;background:var(--paper);color:var(--ink);padding:0;width:min(720px,94vw);max-height:92dvh;overscroll-behavior:contain}dialog::backdrop{background:#110e0bd9;backdrop-filter:blur(6px)}dialog[open]{animation:rise .3s var(--ease)}.modalHead{position:sticky;top:0;z-index:5;background:inherit;padding:12px 24px;border-bottom:1px solid #8885}.modalHead .round{font-size:26px}.dialogCopy{padding:clamp(24px,4vw,60px)}.dialogCopy h3{margin:10px 0 24px}.dialogCopy h4{margin:20px 0 5px}.dialogCopy a.pill{margin-top:26px}.dialogCopy p{overflow-wrap:anywhere}.dialogCopy li{margin-top:10px}.dialogCopy li a{text-decoration:underline}.wide{width:min(1190px,94vw)}.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr))}.columns .dialogCopy{padding:26px;border-right:1px solid var(--line)}.columns h3{font-size:29px}.preview img{max-width:100%;margin:auto;max-height:72vh}.preview{text-align:center;padding:12px}.preview .pill{margin:10px auto}.expanded{padding:14px 10% 30px}.expanded #interactive{padding-top:0}.expanded #interactive>div{height:55vh}.expanded .paper{width:min(86%,48vh);padding:3%}.expanded .compare{aspect-ratio:1.15}
+.theatre{background:#191817;color:#fff;width:min(1290px,96vw)}.theatre .round:hover{background:#fff;color:black}.movie{display:grid;grid-template-columns:1fr 300px;align-items:center}.movie video{width:100%;background:black;aspect-ratio:16/9}.chapters{padding:20px}.chapters button{display:flex;gap:14px;align-items:center;width:100%;padding:14px 5px;border-block-end:1px solid #fff3;font-size:15px}.chapters span{font:13px monospace;color:#c9c1b7}.chapters [aria-current],.chapters button:hover{color:#ff9778}.theatre .actions,.theatre details{padding-inline:22px}.theatre .actions{margin:18px 0}.theatre .underline:hover{color:#ff9778}.theatre details{--line:#fff4}.theatre details p{font-size:15px;color:#eee2d8;max-width:65em}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+@media(max-width:1100px){
+:root{--edge:4.5vw;--head:68px}.front{min-height:600px}nav{gap:19px}nav a{font-size:13px}
+#shots img{object-position:62% center}.opening p{width:44%}.opening .actions{gap:18px}.filmLink{font-size:13px}.side .actions{gap:15px}
+#layers button{padding:20px 12px}.paper{width:88%}.legend{grid-template-columns:1fr}.chartNote{padding-left:8%}#segments{height:52px;margin:20px 0}
+.refRow>button{grid-template-columns:56px 1fr 21% 24px}.case{gap:4%}.steps button{font-size:13px}.steps{gap:12px}
+}
+@media(max-width:940px){
+:root{--head:64px}.headerActions{gap:13px}#menu{display:grid;align-content:center;justify-items:center;width:36px;height:42px;gap:5px}#menu span{height:1.5px;width:22px;background:var(--ink)}#menu[aria-expanded=true] span:first-child{transform:translateY(3.25px) rotate(45deg)}#menu[aria-expanded=true] span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);box-shadow:0 24px 30px #0002;padding:10px var(--edge) 22px}nav.on{display:grid;gap:0}nav a{font-size:16px;border-top:1px solid var(--line)}nav [aria-current]:after{display:none}
+.front{padding-top:55px;min-height:590px}#shots:after{background:linear-gradient(0deg,#080400ad,transparent 36%),linear-gradient(90deg,#0b0808c9,#0d09073d 65%,transparent)}h1{font-size:87px}
+.opening p{width:53%;max-width:355px}.filmLink{display:none}.intro{grid-template-columns:1.12fr 1fr;gap:4%}.intro p{font-size:16px}
+#audienceBody,.case,.targets{grid-template-columns:1fr;gap:32px}.docket{padding:0}.docket h3{max-width:25em}.docket dl{display:grid;grid-template-columns:1fr 2.8fr;gap:8px}.docket dt{margin:3px 0}
+#interactive>div{height:350px}.paper{width:min(86%,337px);padding:17px}.side p{max-width:44em}.side h3{max-width:unset}
+.cinema{grid-template-columns:1fr}.programme{padding:30px}.downloads{gap:15px}.downloads button{padding:6%}.tools{margin-top:42px}.tools .note{margin-top:0}.movie{display:block}.chapters{display:grid;grid-template-columns:1fr 1fr;gap:0 15px;padding:12px 22px}.chapters button{font-size:14px}
+}
+@media(max-width:680px){
+:root{--edge:5.6vw;--head:62px}.space{padding-block:54px}.bar{gap:6px}.brand{font-size:20px;gap:9px}.brand i{height:16px;width:5px;box-shadow:7px 0 currentColor,14px 0 currentColor;margin-right:15px}
+.headerActions{gap:7px}.headerActions .pill{font-size:12px;padding:8px 13px;min-height:36px;gap:7px}#menu{width:31px}
+.front{min-height:clamp(670px,88svh,810px);padding:278px 0 105px;justify-content:flex-end}
+#shots img{height:64%;object-position:80% 40%}#shots img:nth-child(2){object-position:82% 40%}#shots img:nth-child(3){object-position:67% 40%}
+#shots:after{background:linear-gradient(0deg,#130f0c 36%,#130f0ce0 43%,#130f0c4a 58%,transparent 76%)}
+.kicker{font-size:9px;letter-spacing:.11em;gap:8px}.kicker i{width:18px}
+h1{font-size:clamp(68px,18vw,95px);line-height:.88;margin:17px 0 16px}.opening p{width:100%;font-size:16px;max-width:24em;line-height:1.42;min-height:2.84em}
+.opening .actions{margin-top:23px}.pill{min-height:47px;font-size:14px;padding:12px 19px}.switcher{min-height:75px}.turn{display:none}#slides{width:100%;justify-content:space-between;gap:0}#slides span{display:block;font-size:10px;margin:0 0 4px}#slides button{font-size:14px;text-align:left}
+.eyebrow,.mono,.visualHead{font-size:10px}h2{font-size:clamp(42px,11vw,58px)}.intro,.chart,.extras{grid-template-columns:1fr;gap:18px}.intro{margin:17px 0 25px}.tabs,.steps{gap:8px;justify-content:space-between}.tabs button,.steps button{font-size:13px;padding-bottom:13px}
+#audienceBody{padding-top:20px;gap:27px}#visual{padding:14px}.visualHead{left:16px;right:12px;top:12px}.visualHead .round{width:39px;height:39px}#interactive>div{height:clamp(245px,68vw,338px)}.paper{width:min(85%,65vw);padding:13px}.paper .mono{font-size:9px}#hint{font-size:13px;margin-top:16px}.side h3{font-size:37px;margin:12px 0 20px}.side p{font-size:16px}.side .actions{margin-top:20px}.actions{gap:14px}#decision button{font-size:13px;padding:10px 12px}
+#layers button{font-size:15px;width:93%;padding:18px 8px;gap:10px}#layers span{font-size:10px}#branches svg{height:57px}.branchGrid button{padding:18px 6px;font-size:17px}.node{padding:13px 17px}.expanded{padding:15px}.expanded #interactive>div{height:45vh}.expanded .paper{width:min(86%,39vh)}
+.chart{padding:22px 16px}.legend{grid-template-columns:1fr 1fr;gap:5px}.legend button{font-size:13px;gap:5px}.chartNote{border:0;border-top:1px solid var(--line);padding:17px 0 0}.chartNote strong{font-size:57px}.chartNote b{font-size:22px}.chartNote p{font-size:15px}#segments button{font-size:12px}#insight{min-height:0}.note,#count{font-size:13px}
+.filters{width:100%;gap:7px}.filters input,.filters select{font-size:14px;padding:10px 6px;width:50%}.refRow{gap:8px}.refRow>button{grid-template-columns:1fr 22px;gap:7px;padding:16px 0}.refRow>button strong{grid-row:2;grid-column:1/-1;font-size:21px}.refRow>button small{grid-row:3;grid-column:1/-1}.refRow>button span:last-child{grid-row:1;grid-column:2}.refRow label{padding:12px 1px}.compareTools{gap:5px}.compareTools .small{font-size:13px;padding:9px 13px;min-height:39px}
+.case{gap:25px;margin:25px 0}.docket dl{display:block}.docket dt{margin-top:13px}.process{padding:22px 15px}.steps button{font-size:12px}.process .between{gap:8px}.process .pill{padding:10px 16px;font-size:13px}.night dd,.night .process p{font-size:15px}.programme{padding:20px}.downloads{grid-template-columns:1fr;gap:24px;margin-bottom:20px}.downloads button{padding:9% 15%}.extras{gap:0}#prints{grid-template-columns:1fr 1fr;gap:14px}.timeline button{font-size:13px}.timeline button span{display:none}#phase{display:block;margin:20px 0 30px}#phase p{margin-top:7px}.targets{gap:15px}.simulation .between{flex-wrap:wrap}.outcomes dd{font-size:23px}.outcomes dt{font-size:14px}.simulation label{font-size:15px}
+.modalHead{padding:10px 15px}.modalHead .round{width:40px;height:40px;flex:none}.chapters{display:block;padding:5px 14px}.chapters button{padding:11px 5px}.theatre .actions,.theatre details{padding-inline:14px}.theatre .actions{gap:12px}.theatre .underline{font-size:13px}
+}
+@media(max-width:366px){.headerActions .pill{font-size:11px;padding-inline:10px}.headerActions .play{display:none}.brand{font-size:18px}.refRow label{font-size:12px}.tabs button{font-size:12px}.legend{grid-template-columns:1fr}.front{padding-top:240px}.steps button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+@media print{header,.cover,.actions,.filters,.compareTools,button.round,footer{display:none}.space{padding:22px 0}body{font:11pt/1.4 Arial}.case,.chart,.targets,.downloads,figure{break-inside:avoid}*{print-color-adjust:exact}}
+h1{letter-spacing:-.049em}h1 em{letter-spacing:-.051em}h2,h3{letter-spacing:-.038em}
+#shots:after{background:linear-gradient(0deg,rgba(14,7,3,.72),transparent 25%),linear-gradient(90deg,#0a070570 0%,#0c05034f 36%,transparent 61%)}
+#visual{isolation:isolate}#visual:before{content:"";inset:0;position:absolute;background:radial-gradient(var(--deep) .65px, transparent .8px);background-size:17px 17px;opacity:.17;z-index:-1;mask-image:linear-gradient(135deg,#000,transparent 90%)}
+#layers svg{margin-left:auto;width:33px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#layers button{padding:21px 6%;font-size:clamp(16px,1.24vw,22px)}
+.branchGrid small{display:block;font:13px Arial;letter-spacing:0;line-height:1.4;margin-top:9px}.branchGrid button{border:1px solid #14443933;position:relative}.branchGrid button:before{content:'';width:27px;height:3px;position:absolute;inset:0 0 auto;margin:auto;background:currentColor}.branchGrid button[aria-pressed=true]{transform:translateY(-5px)}.node{font-style:italic}
+#segments button{font-variant-numeric:tabular-nums}#chartData{margin-inline-start:8px}main [tabindex="-1"]:focus,section:focus{outline:none}
+#draft form label{color:#f6b19b}#draft .actions{gap:12px}
+.theatre .pill{background:#f5e9d8;color:#291b16}.theatre .pill:hover{color:white}
+#zoomCopy{max-width:42em;margin:22px auto;text-align:center}
+#layers button,#branches button{transition:color .25s,background .3s,transform .5s var(--ease),box-shadow .35s}
+#interactive>div:not([hidden]),.side{animation:rise .5s var(--ease)}
+#shots img,.paper{user-select:none;-webkit-user-drag:none}
+@media (min-width:941px) and (max-width:1100px){#layers button{padding:16px 4%;gap:10px}.paper{max-width:286px}.branchGrid button{padding:18px 6px}}
+@media (max-width:940px){#shots:after{background:linear-gradient(0deg,#080400ad,transparent 36%),linear-gradient(90deg,#0b0808c9,#0d09073d 65%,transparent)}}
+@media (max-width:680px){#shots:after{background:linear-gradient(0deg,#130f0c 36%,#130f0ce0 43%,#130f0c4a 58%,transparent 76%)}#layers button{padding:16px 5%;font-size:15px;gap:8px}#layers svg{width:24px}#hint{font-size:14px}.branchGrid small{font-size:12px;line-height:1.2}.tabs button,.steps button{min-height:44px}.steps button{padding-bottom:6px}.turn{display:none}.refRow label{min-height:44px}.simulation input{height:30px}.night .pill{font-size:13px}.tabs,.steps{gap:5px}.compareTools>div{gap:6px}.compareTools .underline{font-size:12px}}
+@media(max-width:375px){.branchGrid button{font-size:16px}.tabs button,.steps button{font-size:11px}.compareTools{flex-wrap:wrap}.simulation .between{gap:9px}#layers button{padding-inline:8px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){#interactive>div:not([hidden]),.side{animation:none}}
+
+#liveCover{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:60% 42%;pointer-events:none;opacity:0;z-index:-1}
+#liveCover.playing{opacity:1;transition:opacity .4s ease}
+#coverToggle{color:white;height:39px;width:39px;display:grid;place-content:center;border:1px solid #fff9;border-radius:50%;margin-left:auto}
+#coverToggle:before{display:block;content:'';width:4px;height:12px;border-inline:2px solid currentColor}
+#coverToggle.paused:before{width:0;height:0;border:6px solid transparent;border-left:10px solid currentColor;margin-right:-8px}
+#coverToggle:hover{background:white;color:black}
+#perspectives{padding:clamp(34px,3.3vw,54px) 0 clamp(46px,4.3vw,68px)}
+.actTop{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.actTop h2{font-size:clamp(38px,3.35vw,56px);padding:0 0 16px}.actTop .tabs{gap:clamp(32px,4.8vw,100px);border:none;align-self:stretch}.actTop .tabs button{align-self:stretch;padding:0 0 10px;font-size:15px}
+.actTop .tabs button:before{font:11px monospace;letter-spacing:.06em;margin-right:10px;color:#68615d}
+.actTop button:first-child:before{content:'01'}.actTop button:nth-child(2):before{content:'02'}.actTop button:last-child:before{content:'03'}
+#audienceBody{padding-top:26px;grid-template-columns:1.09fr 1fr;gap:5%}
+.desk{isolation:isolate;position:relative;overflow:hidden;align-self:stretch;min-height:clamp(350px,27vw,425px)}
+.deskLive{position:absolute;inset:0;overflow:hidden;animation:rise .35s ease;color:white}
+#studioDesk{background:radial-gradient(ellipse at 55% 16%,#f7e4c8,#dac4b0);color:#3a241a}
+#studioDesk:before{content:'';position:absolute;inset:0;background-image:repeating-radial-gradient(ellipse at 40% 105%,transparent 0,transparent 17px,#824e291f 18px,transparent 19px);transform:skew(-30deg,0) scale(1.4);pointer-events:none}
+.artLabel,.helper{font-size:13px;letter-spacing:.01em;font-weight:500;position:absolute;left:0;right:0;text-align:center;bottom:5%;line-height:1.3}
+.artLabel{font:600 10px/1.3 Arial;text-transform:uppercase;letter-spacing:.13em;top:6%;bottom:auto}
+.slotWrap{position:absolute;display:flex;align-items:center;justify-content:space-between;inset:0 5%;pointer-events:none}
+.slot{width:25%;height:50%;max-height:176px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;pointer-events:auto;border:1.25px dashed #5c392b77;color:#543428;background:#fff7ed42;font-size:14px;font-weight:bold;line-height:1.3;text-align:center;padding-inline:4px}
+.slot svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;width:34px}
+.slot.near,.slot:hover,.slot[aria-pressed=true]{background:#fff9efdc;border:1px solid #9c3b1b;color:#973110}
+#paperFile{position:absolute;left:50%;top:50%;width:min(35%,235px);transform:translate(-50%,-50%) rotate(-7deg);padding:1.2%;background:#fff8ec;box-shadow:0 25px 34px -14px #33130093,0 2px 3px #33090026;cursor:grab;touch-action:none;transition:transform .65s cubic-bezier(.2,.9,.15,1.1);user-select:none}
+#paperFile img{pointer-events:none;aspect-ratio:1}
+#paperFile[data-dock="0"]{transform:translate(-60%,-50%) rotate(-11deg)}
+#paperFile[data-dock="1"]{transform:translate(-40%,-50%) rotate(9deg)}
+#paperFile.held{transition:none;cursor:grabbing;pointer-events:auto}
+#clientDesk{background:#183149}#clientDesk img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+#cropMask{position:absolute;inset:0 var(--inset);border-inline:1px dashed white;box-shadow:0 0 0 500px #05162ec4;display:flex;align-items:end;justify-content:center}
+#cropMask span{margin-bottom:68px;padding:5px 11px;color:white;background:#0f2338da;font-size:12px;border-radius:2px}
+#clientDesk .artLabel{left:4%;right:auto;text-shadow:0 1px 4px #000c}
+.proofTool{display:flex;justify-content:center;gap:16px;align-items:center;background:linear-gradient(0deg,#0a1525ea,#0a1525cc 60%,transparent);position:absolute;bottom:0;left:0;right:0;padding:24px 5% 16px;font-size:13px}
+.proofTool input{flex:1;accent-color:white;height:28px}
+#ruling{display:flex;gap:10px;margin:17px 0 10px}
+#ruling button{border:1px solid #27445b88;padding:9px 16px;border-radius:28px;font-size:14px;color:#254961;font-weight:600}
+#ruling [aria-pressed=true],#ruling button:hover{background:var(--deep);color:white}
+#reviewDesk{background:repeating-linear-gradient(115deg,#00231d17 0 1px,transparent 1px 8px),radial-gradient(ellipse at top left,#447564,#0c372f);display:grid;place-items:center;padding:6% 7% 10%}
+.manuscript{background:#fff9eb;position:relative;transform:rotate(-2deg);width:96%;padding:6%;color:#16362d;box-shadow:4px 4px 0 #c5cebd,7px 7px #dcdcca,0 20px 40px #031d1a6e}
+.manuscript .between{border-bottom:1px solid #122e1e55;padding-bottom:12px}.manuscript .between:last-child{border-top:1px solid #122e1e55;padding:9px 0 0;border-bottom:none;font-size:13px}
+#draftStatement{font:clamp(25px,2.15vw,36px)/1.26 var(--ser);letter-spacing:-.03em;margin:16px 0;color:#362d24}
+#draftStatement button{display:inline;letter-spacing:inherit;text-decoration:underline;text-decoration-color:#ce442e;text-decoration-thickness:1px;text-underline-offset:4px;max-width:100%;vertical-align:top}
+#draftStatement button:hover{background:#f6ddc9}
+#draftStatement button[aria-pressed=true]{color:#085943;background:#d7eada;text-decoration-color:currentColor;font-style:italic}
+#draftStatement{font-size:0}
+#draftStatement button{font-size:clamp(24px,2.06vw,34px);letter-spacing:-.03em;line-height:1.26;display:block;width:100%}
+#editGuide{font-size:13px;color:#f8eedb;bottom:4%}
+#perspectives .side{padding:12px 0}
+#perspectives .side h3{font-size:clamp(34px,3.15vw,54px);line-height:1.03;margin:13px 0}
+#perspectives .side p{margin:12px 0 6px;font-size:clamp(16px,1.15vw,18px);line-height:1.44}
+#perspectives .side .actions{margin-top:20px;gap:12px 21px}
+#perspectives .pill{min-height:44px;padding:12px 21px}
+#roadRef{font-size:14px;line-height:1.55}
+#caseNote{border-left:2px solid #ff9778;padding-left:14px;margin-top:18px;font-size:15px;color:#ffb99e}
+.theatre .modalHead{padding-block:6px}.theatre .movie{grid-template-columns:minmax(0,1fr) 248px}.theatre .chapters button{font-size:14px;gap:8px;padding:10px 0}.theatre .actions{margin:10px 0}
+.theatre .movie video{max-height:68vh}.theatre .chapters{padding:16px}
+.theatre details summary{padding:12px 0}
+#home .filmLink{text-shadow:0 1px 8px #100401}
+@media(max-width:1100px){
+#liveCover{object-position:62% center}
+#perspectives .side h3{font-size:36px}#perspectives .side p{font-size:16px}
+#perspectives .side .actions{margin-top:16px;gap:10px 14px}
+}
+@media(max-width:940px){
+#audienceBody{grid-template-columns:1fr 1.05fr;gap:4%}
+.slot{height:35%;font-size:12px}.slotWrap{inset:0 3%}
+.proofTool{gap:8px;font-size:12px}.manuscript{padding:5%}#draftStatement button{font-size:22px}
+#editGuide{bottom:3%}#perspectives .side .pill{padding:11px 15px}
+#perspectives .side p{font-size:15px}.artLabel,.helper{font-size:12px}
+}
+@media(max-width:760px){
+#perspectives{padding-block:30px 38px}.actTop{display:block}.actTop h2{font-size:36px}.actTop .tabs{justify-content:space-between;gap:8px}.actTop .tabs button{font-size:14px;min-height:42px;padding:7px 0 13px}
+.actTop .tabs button:before{margin-right:6px;font-size:10px}
+#audienceBody{grid-template-columns:1fr;gap:18px;padding-top:18px}
+.desk{min-height:clamp(252px,62vw,336px)}
+#perspectives .side{padding:0}#perspectives .side h3{font-size:33px;line-height:1.02;margin:10px 0}
+#perspectives .side h3 br{display:none}#perspectives .side h3 em:before{content:' '}
+#perspectives .side p{line-height:1.42;margin-top:6px;font-size:16px}
+#ruling{margin:12px 0}#ruling button{padding:8px 13px}
+.slot{height:46%;width:26%}#paperFile{width:min(35%,205px)}.slot svg{width:27px}
+#reviewDesk{padding:14px 5% 40px}.manuscript{padding:4% 5%}.manuscript .between{padding-bottom:7px}.manuscript .between:last-child{padding-top:4px}
+#draftStatement{margin:10px 0}#draftStatement button{font-size:clamp(19px,4.9vw,26px)}
+#clientDesk .artLabel{font-size:9px}.proofTool{gap:8px;padding:15px 4% 9px}
+#cropMask span{margin-bottom:50px}
+}
+@media(max-width:680px){
+#shots img,#liveCover{height:64%;object-position:69% 40%}#shots img:nth-child(2),#liveCover[data-scene="1"]{object-position:71% 40%}#shots img:nth-child(3),#liveCover[data-scene="2"]{object-position:62% 40%}
+#coverToggle{position:absolute;right:0;bottom:calc(100% + 30px);width:38px;height:38px}
+}
+@media(max-width:410px){
+.actTop .tabs button:before{display:none}.actTop .tabs button{font-size:13px}
+#perspectives .side .actions{gap:11px}#toRecord,#toTask{font-size:13px}
+#reviewDesk{padding:11px 3.4% 38px}#draftStatement button{font-size:19px}#editGuide{font-size:11.5px}
+#perspectives .side h3{font-size:31px}
+}
+@media(prefers-reduced-motion:reduce){.deskLive,#liveCover,#paperFile{transition:none;animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#perspectives">Skip to perspectives</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#home" aria-label="Trust in Practice home"><i></i>Trust in Practice</a>
+<nav id="links" aria-label="Sections"><a href="#perspectives">Perspectives</a><a href="#evidence">Evidence</a><a href="#ledger">Ledger</a><a href="#studio">Studio</a><a href="#evaluation">Evaluation</a></nav>
+<div class="headerActions"><button class="pill small" data-film="0"><span class="play"></span>Watch film</button><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div>
+</div><div id="readProgress"></div>
+</header>
+<main>
+<section class="cover" id="home" aria-label="Campaign homepage">
+<div id="shots" aria-hidden="true"><img src="assets/cover.webp" fetchpriority="high" alt="" class="active"><img src="assets/enterprise.webp" alt=""><img src="assets/forum.webp" alt=""><video muted loop playsinline preload="none" id="liveCover" aria-hidden="true"></video></div>
+<div class="wrap front">
+<div class="opening"><div class="kicker"><i></i>Adobe &nbsp; / &nbsp; Independent campaign proposal</div>
+<h1>Trust in<br><em>Practice<span>.</span></em></h1>
+<p id="heroLead" aria-live="polite">Who decides how a creative work can be used to train AI? Start with the person who made it.</p>
+<div class="actions"><button class="pill red" id="start">Explore creator rights <span>↓</span></button><button class="filmLink" data-film="0"><i class="play"></i>Campaign film &nbsp;·&nbsp; 00:59</button></div>
+</div>
+<div class="switcher">
+<div role="group" aria-label="Opening perspectives" id="slides"><button aria-pressed="true"><span>01</span>Creators</button><button aria-pressed="false"><span>02</span>Enterprise</button><button aria-pressed="false"><span>03</span>Advocacy</button></div>
+<button id="coverToggle" type="button" aria-label="Pause opening motion"></button><div class="turn"><span id="position">01 &nbsp; / &nbsp; 03</span><button class="round" aria-label="Previous perspective">←</button><button class="round" aria-label="Next perspective">→</button></div>
+</div>
+</div></section>
+<section class="wrap" id="perspectives" aria-labelledby="actTitle">
+<div class="actTop"><h2 id="actTitle">Your <em>call.</em></h2>
+<div class="tabs audience" role="group" aria-label="Choose a perspective"><button aria-pressed="true">Creators</button><button aria-pressed="false">Enterprise</button><button aria-pressed="false">Advocacy</button></div></div>
+<div id="audienceBody" data-road="0">
+<div class="desk">
+<div class="deskLive" id="studioDesk">
+<div class="artLabel">Paper Flight &nbsp; / &nbsp; 01</div>
+<div class="slotWrap">
+<button class="slot" data-bin="0"><svg viewBox="0 0 36 28"><path d="M9 24a7 7 0 0 1 0-14A10 10 0 0 1 28 12a6 6 0 1 1 0 12z"/></svg>Cloud file</button>
+<button class="slot" data-bin="1"><svg viewBox="0 0 36 28"><rect x="6" y="3" width="24" height="22" rx="2"/><path d="M6 21l8-8 4 4 6-7 6 8"/><circle cx="13" cy="9" r="2"/></svg>Adobe Stock</button>
+</div>
+<div id="paperFile" aria-hidden="true"><img src="assets/flight.webp" alt="" draggable="false"></div>
+<div class="helper" id="dragHint">Drag the print or select a destination</div>
+</div>
+<div class="deskLive" id="clientDesk" hidden>
+<img src="assets/campaign.webp" alt="Sample advert with a glass perfume bottle and a folded red crane" draggable="false">
+<div id="cropMask"><span>Initial crop</span></div><span class="artLabel">Campaign proof &nbsp; / &nbsp; UK</span>
+<div class="proofTool"><label for="frameWidth">Original crop</label><input id="frameWidth" type="range" aria-label="Simulate an extended product image" value="40" min="0" max="100"><span>AI extension</span></div>
+</div>
+<div class="deskLive" id="reviewDesk" hidden>
+<div class="manuscript">
+<div class="between mono"><span>Draft statement</span><span id="editCount">0 / 2</span></div>
+<div id="draftStatement">“<button id="textA" aria-pressed="false"></button> <button id="textB" aria-pressed="false"></button>”</div>
+<div class="between"><span>Fictional copy</span><button class="underline" id="undoDraft">Reset</button></div></div>
+<div class="helper" id="editGuide">Select the underlined phrases to revise the claim</div>
+</div>
+</div>
+<div class="side">
+<div id="roadLabel" class="eyebrow"></div>
+<h3 id="roadTitle"></h3>
+<div id="ruling" hidden role="group" aria-label="What should the buyer do?"><button>Publish now</button><button>Hold for review</button></div>
+<div aria-live="polite"><p id="roadCopy"></p><button id="roadRef" class="underline"></button></div>
+<div class="actions"><button id="toRecord" class="pill">Follow the case →</button><button id="toTask" class="underline"></button></div>
+</div>
+</div>
+</section>
+
+<section class="space tinted" id="evidence"><div class="wrap">
+<div class="eyebrow">02 &nbsp; / &nbsp; Evidence library</div>
+<div class="intro"><h2>What can we<br><em>conclude?</em></h2><p>In Adobe’s survey, 86% of respondents reported a positive effect of AI on their work. The survey leaves an important question open. Do they trust Adobe to use their work responsibly?</p></div>
+<div class="chart"><div><div class="mono">E-01 &nbsp; / &nbsp; AI attitudes &nbsp; · &nbsp; June 2026</div><div id="segments"></div><div class="legend" id="legend"></div></div>
+<div class="chartNote" aria-live="polite"><strong id="stat">41%</strong><div><b id="segTitle">Pragmatic Middle</b><p id="insight"></p></div></div></div>
+<p class="note"><button class="underline" data-ref="1">Adobe Labs (2026) ↗</button> Nearly 2,000 creatives in the US, UK and Japan. Select a segment for our proposed response. The US–UK pilot would need its own baseline. <a class="underline" id="chartData">Chart data ↓</a></p>
+<div class="tools"><h3>Source index</h3><div class="filters"><input type="search" id="search" placeholder="Search sources" aria-label="Search sources"><select id="filter" aria-label="Filter sources"><option value="">All perspectives</option><option value="0">Creators</option><option value="1">Enterprise</option><option value="2">Advocacy</option></select></div></div>
+<div class="between compareTools"><span id="count" role="status"></span><div><button class="underline" id="clear" hidden>Clear</button> <button id="match" class="pill small" disabled>Compare (0)</button></div></div>
+<div id="index"></div>
+</div></section>
+<section class="space night" id="ledger"><div class="wrap">
+<div class="eyebrow">03 &nbsp; / &nbsp; Accountability Ledger</div>
+<div class="intro"><h2>Ask a question.<br><em>Follow the response.</em></h2><p>Who should answer, which evidence applies and what stays open? These three fictional records show how a campaign team could respond. Working days run from receipt.</p></div>
+<div class="tabs cases" role="group" aria-label="Select a case"><button aria-pressed="true">Content use</button><button aria-pressed="false">AI assurance</button><button aria-pressed="false">Public challenge</button></div>
+<div class="case">
+<div class="docket"><div class="mono" id="docketID"></div><h3 id="issue"></h3><p id="caseNote" hidden></p><dl><dt>Proposed owner</dt><dd id="owner"></dd><dt>Review point</dt><dd id="due"></dd></dl><div id="caseRefs"></div></div>
+<div class="process"><div class="steps" role="group" aria-label="Response stages"><button aria-pressed="true">01 &nbsp; Scope</button><button aria-pressed="false">02 &nbsp; Evidence</button><button aria-pressed="false">03 &nbsp; Response</button></div>
+<div aria-live="polite"><h3 id="stageTitle"></h3><p id="finding"></p><div class="callout"><div class="mono">Next action</div><p id="nextAction"></p></div></div>
+<div class="between"><button id="saveCase" class="underline">Save case ↓</button><button id="advance" class="pill">Next stage →</button></div></div>
+</div>
+<details id="draft"><summary>Draft your own question</summary><p>Choose the closest case above. Use the box to frame your question for that team. Only you can see this draft. Nothing is submitted.</p><form id="local"><label for="question" class="mono" id="draftLabel">Your question</label><div class="actions"><input required maxlength="240" id="question" placeholder="Which terms apply to my illustration?" autocomplete="off"><button class="pill">Preview route ↗</button></div></form></details>
+</div></section>
+<section class="space wrap" id="studio">
+<div class="eyebrow">04 &nbsp; / &nbsp; Campaign studio</div>
+<div class="intro"><h2>In their <em>own words.</em></h2><p>An illustrator asks whether editing Paper Flight in the cloud gives permission to train AI. Watch the 30-second story, then check the terms behind the answer.</p></div>
+<div class="cinema">
+<button id="poster" data-film="1" aria-label="Play In Their Own Words"><img src="assets/poster.jpg" loading="lazy" alt="Paper Flight, a red origami crane on a midnight-blue print"><span class="bigPlay"><i class="play"></i></span></button>
+<div class="programme"><div class="mono">Screening room &nbsp; / &nbsp; 02 films</div><button data-film="1">In Their Own Words <small>00:30 &nbsp; ↗</small></button><button data-film="0">Trust in Practice <small>00:59 &nbsp; ↗</small></button><p>English captions, transcripts and synthetic voices. The people and dialogue are illustrative.</p><button class="underline" data-ref="6">Check the terms in the episode ↗</button></div></div>
+<div class="tools"><h3>Campaign materials</h3><span class="note">Preview a cover or download a fillable PDF. No form submits data.</span></div>
+<div class="downloads" id="downloads"></div>
+<div class="extras"><details id="checklist"><summary>Enterprise review &nbsp; / &nbsp; 5 checks</summary><p>A retailer plans to extend a product image for UK advertising. The editor’s model is unconfirmed. Tick each topic once you’ve considered it.</p><div id="checks"></div><p id="checkHint" role="status"></p><div class="actions"><button class="underline" id="reset">Reset</button><button class="underline" data-case="1">Go to assurance record ↗</button></div></details>
+<details id="forum"><summary>Assurance Forum &nbsp; / &nbsp; Opening address</summary><div class="mono">Proposed remarks &nbsp; · &nbsp; Month 05</div><blockquote>“Our commitments should be open to examination. Today we will explain what our evidence supports, where its boundaries lie and which questions remain unanswered. Please challenge our account. Every substantive unanswered question will receive a named owner and a review date.”</blockquote><div class="mono">Select a question for the moderator</div><div id="challenges"></div><p id="answer" role="status"></p><button data-case="2" class="underline">Open public challenge ↗</button></details></div>
+<details id="gallery"><summary>Campaign artwork &nbsp; / &nbsp; 4 earlier concepts</summary><div id="prints"></div></details>
+</section>
+<section class="space tinted" id="evaluation"><div class="wrap">
+<div class="eyebrow">05 &nbsp; / &nbsp; Evaluation</div>
+<div class="intro"><h2>How would we<br><em>measure trust?</em></h2><p>The proposed US–UK pilot runs for six months. Survey changes and response times answer different questions. All figures below are planning assumptions or targets.</p></div>
+<div class="timeline" aria-label="Pilot month" role="group"></div><div id="phase" aria-live="polite"></div>
+<div class="targets"><div><h3>Changes in perception</h3><p>Compare positive ratings before exposure and in month six. A positive rating means a mean score of at least four on a five-point scale.</p>
+<dl class="outcomes"><div><dt>O1 &nbsp; Creator transparency</dt><dd>+10 pp</dd></div><div><dt>O2 &nbsp; Creator integrity</dt><dd>+8 pp</dd></div><div><dt>O3 &nbsp; Enterprise governance</dt><dd>+8 pp</dd></div></dl>
+<p class="note">pp = percentage points. Report uncertainty and the number of matched participants for each measure.</p>
+<details><summary>Sampling and interpretation</summary><p>Recruit 500 creators and 300 enterprise decision-makers. With 20% attrition, around 400 and 240 would remain. Check for selective dropout and calculate power before recruitment. An eight-point change may be difficult to detect.</p><p>Collect responses in months 1, 4 and 6. Report paired changes with 95% confidence intervals, adjust for multiple tests and retain continuous scores. Report “insufficient knowledge” separately. Follow-up interviews can help explain the findings. Change alone cannot establish causation.</p></details></div>
+<div class="simulation"><div class="mono">O4 &nbsp; / &nbsp; Illustrative response simulator</div><div class="between"><strong id="ratio"></strong><span>Target ≥ 75%</span></div>
+<label for="n">Published substantive advocacy challenges <output id="den"></output></label><input type="range" min="0" max="24" id="n" value="8">
+<label for="k">Replies with evidence within 20 working days <output id="num"></output></label><input type="range" min="0" max="8" value="6" id="k">
+<p id="result" role="status"></p><button id="restore" class="underline">Reset example</button>
+</div></div>
+<details><summary>How would we check response quality?</summary><p>Record all received challenges, explain exclusions and publish the denominator. Ask independent reviewers whether each reply addresses the question and provides useful evidence. A timely answer may still leave a case open.</p><p>The separate service standard is an initial response to at least 90% of substantive submissions within ten working days. An acknowledgement alone does not qualify as an evidence-linked reply.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="between"><a class="brand" href="#home"><i></i>Trust in Practice</a><a href="#home" class="underline">Back to top ↑</a></div><p>This independent IOM307 academic proposal explores responsible AI communication for Adobe. Adobe has neither commissioned nor endorsed it. AI assisted with writing, visual production and development. The people and product mock-ups are illustrative. All campaign records and results shown in the simulator are hypothetical.</p><div class="between"><span>Local demonstration · No submissions or analytics</span><button id="credits" class="underline">Sources &amp; production notes ↗</button></div></div></footer>
+<dialog id="modal" aria-labelledby="dlgName"><div class="modalHead"><b class="mono" id="dlgName"></b><button aria-label="Close" class="round" id="close">×</button></div><div id="content"></div></dialog>
+<script>const library=[{"author": "Adobe Labs", "date": "June 2026", "title": "How creatives are thinking about AI", "kind": "Survey", "routes": [0], "claim": "Adobe worked with Bond Brand Loyalty. The Directions Group surveyed nearly 2,000 creatives across the US, UK and Japan. The largest of four attitude segments, the Pragmatic Middle, accounted for 41%.", "limit": "The segments describe attitudes towards creative AI. They cannot establish trust in Adobe or serve as a baseline for the proposed US–UK pilot.", "action": "Measure transparency and integrity directly before the pilot.", "url": "https://www.adobe.com/ai/research/202606/how-creatives-are-thinking-about-ai.html", "id": "E-01"}, {"author": "Adobe", "date": "11 September 2025", "title": "Enterprise adoption of Adobe AI", "kind": "Company announcement", "routes": [1], "claim": "Adobe reported that nearly 90% of its top 50 enterprise accounts had adopted at least one AI-first offering. The release includes selected customer comments.", "limit": "Adobe does not explain how it ranked these accounts. Usage alone cannot establish confidence in governance or quantify the benefits for other customers.", "action": "Ask procurement teams whether they can identify the relevant model, terms and unresolved risks.", "url": "https://news.adobe.com/news/2025/09/global-enterprises-embrace-adobe-ai-innovations-power-growth", "id": "E-02"}, {"author": "Rahat Sethi, Adobe", "date": "1 December 2026", "title": "AI management-system certification", "kind": "Governance announcement", "routes": [1], "claim": "Adobe announced ISO/IEC 42001 certification of its AI management system within a defined scope.", "limit": "This review covers the company announcement. The certificate and its scope annex have not been independently examined. No specific output has been cleared for use.", "action": "Request the certificate and scope annex, identify the service and provider, then check the agreement and the intended deployment.", "url": "https://blog.adobe.com/security/adobe-achieves-iso-iec-42001-certification-for-ai-governance", "id": "E-03"}, {"author": "Authors Guild", "date": "29 April 2026", "title": "AI clauses in publishing contracts", "kind": "Advocacy position", "routes": [0, 2], "claim": "The Authors Guild proposes express authorisation for AI training rights in book publishing agreements.", "limit": "The clauses concern publishing contracts. They cannot establish which terms apply to a stock illustration or how Adobe handled a particular file.", "action": "Ask how the contract defines permitted uses and records an author’s choice.", "url": "https://authorsguild.org/news/authors-guild-releases-new-ai-model-clauses-and-issues-updates/", "id": "E-04"}, {"author": "Electronic Frontier Foundation", "date": "2025", "title": "Copyright and generative AI regulation", "kind": "Policy memorandum", "routes": [2], "claim": "In its US transition memorandum, EFF asks policymakers to consider the effects of copyright and licensing rules on research, speech and competition.", "limit": "The memo addresses public policy. It does not assess Adobe or imply a direct dispute with the Authors Guild.", "action": "Ask who could lose access under an expensive licensing regime and publish the rationale for any proposed safeguards.", "url": "https://www.eff.org/wp/eff-transition-memo-incoming-trump-administration", "id": "E-05"}, {"author": "Adobe", "date": "Effective 3 October 2025", "title": "General Terms of Use · §2.2(F)", "kind": "Published terms", "routes": [0, 1], "claim": "Section 2.2(F) excludes ordinary local and cloud content from generative AI training. A submission to Adobe Stock is governed by a separate contributor agreement.", "limit": "File history, product-specific terms and separately negotiated agreements matter. Reading the general terms cannot establish how a particular file was handled.", "action": "Identify the service, applicable version and any Stock submission. Check sections 1.2, 2.2(F) and 4.3(C)(2) alongside the relevant agreement.", "url": "https://www.adobe.com/legal/terms.html", "id": "E-06"}, {"author": "Scott Belsky and Dana Rao, Adobe", "date": "10 June 2024", "title": "Updating Adobe’s Terms of Use", "kind": "Dated company statement", "routes": [0], "claim": "Adobe explained planned revisions to its terms and distinguished ordinary customer content from licensed material, including Adobe Stock.", "limit": "This is a dated communication about policy. It does not by itself determine the terms governing a later use.", "action": "Compare the statement with the terms in force when the work was supplied.", "url": "https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use", "id": "E-07"}]; const assets={};</script>
+<script>'use strict';
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s)), by=id=>document.getElementById(id);
+const put=(id,text)=>by(id).textContent=text;
+const mediaCache=new Map();
+function media(name){
+ if(mediaCache.has(name))return mediaCache.get(name); if(!assets[name])return 'assets/'+name;
+ if(!mediaCache.has(name)){
+  const data=assets[name],offset=data.indexOf(','),mime=data.substring(5,data.indexOf(';'));
+  const raw=atob(data.slice(offset+1)),arr=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++)arr[i]=raw.charCodeAt(i);
+  mediaCache.set(name,URL.createObjectURL(new Blob([arr],{type:mime})));delete assets[name];
+ }
+ return mediaCache.get(name)
+}
+function file(name,label,style='underline'){return '<a class="'+style+'" download="'+name+'" href="'+media(name)+'">'+label+'</a>'}
+function radio(selector,i){all(selector).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+function bind(selector,cb){all(selector).forEach((b,i)=>b.onclick=()=>cb(i))}
+function scrollToID(id){
+ const el=by(id);if(!el)return;
+ if(el.tagName==='DETAILS')el.open=true;
+ if(location.hash!=='#'+id)location.hash=id;
+ el.scrollIntoView({block:'start'});
+ el.setAttribute('tabindex','-1');el.focus({preventScroll:true})
+}
+function menu(open){by('links').classList.toggle('on',open);by('menu').setAttribute('aria-expanded',open)}
+by('menu').onclick=()=>menu(!by('links').classList.contains('on'));
+by('chartData').href=media('attitudes.csv');by('chartData').download='attitudes.csv';document.addEventListener('click',e=>{if(!e.target.closest('#menu'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&by('links').classList.contains('on')){menu(false);by('menu').focus()}});
+function scrollState(){
+ const top=window.scrollY;
+ by('readProgress').style.width=100*top/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+ let curr=all('main>section').filter(e=>e.getBoundingClientRect().top<=innerHeight*.34).pop();
+ all('nav a').forEach(a=>{if(curr&&a.hash==='#'+curr.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+}
+window.addEventListener('scroll',scrollState,{passive:true});scrollState();
+const modal=by('modal'), content=by('content');
+function clean(){
+ const v=content.querySelector('video');if(v){v.ontimeupdate=null;v.onended=null;v.pause();v.removeAttribute('src');v.load()}
+
+ content.replaceChildren()
+}
+function show(title,html,cls=''){
+ clean();modal.className=cls;put('dlgName',title);content.innerHTML=html;
+ if(!modal.open)modal.showModal();
+ modal.scrollTop=0;by('close').focus({preventScroll:true})
+}
+by('close').onclick=()=>modal.close();
+modal.onclose=()=>{if(!modal.open)clean()};
+modal.onclick=e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()};
+const roles=[
+ ['Who decides how a creative work can be used to train AI? Start with the person who made it.','Explore creator rights','Editing desk','Creator Voice Initiative','Your work. Your rights.<br><em>Your voice.</em>','Watch the episode ↗','Drag the divider to compare colour treatments. A visible edit alone tells us nothing about permission.'],
+ ['A team wants to publish an AI-assisted image. What evidence should it ask for first?','Review AI governance','Assurance review','Responsible AI Transparency Hub','Know the commitments.<br><em>Understand the boundaries.</em>','Try the checklist ↗','Select a layer to see what the team still needs to verify.'],
+ ['A public commitment should stand up to scrutiny. Who can challenge it and follow the reply?','Explore public scrutiny','Public scrutiny','Responsible AI Assurance Forum','Challenge<br><em>the evidence.</em>','Explore the forum ↗','Choose a policy perspective. Both organisations are independent of this proposal.']
+];
+let road=0,slide=0;
+const scenes=['cover','enterprise','forum'];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let stopLoops=reduced.matches, heroOn=true,clip=by('liveCover'),clipID=-1;
+function toggleLabel(){
+ const txt=stopLoops?'Play opening motion':'Pause opening motion';
+ by('coverToggle').setAttribute('aria-label',txt);
+ by('coverToggle').title=txt;
+ by('coverToggle').classList.toggle('paused',stopLoops)
+}
+function playShot(){
+ toggleLabel();
+ if(document.hidden||modal.open||!heroOn||stopLoops){
+   clip.pause();if(clipID!==slide)clip.classList.remove('playing');return
+ }
+ if(clipID!==slide){
+  clip.classList.remove('playing');clipID=slide;clip.dataset.scene=String(slide);clip.muted=true;
+  clip.src=media(scenes[slide]+'.mp4')
+ }
+ const src=clip.src;clip.play().then(()=>{if(src===clip.src&&!clip.paused)clip.classList.add('playing')}).catch(error=>{
+  if(error.name!=='AbortError'&&src===clip.src){stopLoops=true;toggleLabel()}
+ })
+}
+by('coverToggle').onclick=()=>{stopLoops=!stopLoops;playShot()};
+reduced.addEventListener('change',e=>{stopLoops=e.matches;playShot()});
+if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{heroOn=e.isIntersecting&&e.intersectionRatio>.045;playShot()},{rootMargin:'-62px 0px 0px',threshold:[0,.05]}).observe(by('home'));
+document.addEventListener('visibilitychange',playShot);
+new MutationObserver(playShot).observe(modal,{attributes:true,attributeFilter:['open']});
+function changeSlide(n){
+ slide=(n+3)%3;
+ all('#shots img').forEach((el,i)=>el.classList.toggle('active',slide===i));
+ radio('#slides button',slide);put('heroLead',roles[slide][0]);by('start').innerHTML=roles[slide][1]+' <span>↓</span>';
+ put('position','0'+(slide+1)+'  /  03');playShot()
+}
+bind('#slides button',perspective);bind('.turn button',i=>perspective((slide+(i?1:2))%3));
+let touchX,touchY;
+by('home').addEventListener('touchstart',e=>{touchX=e.touches[0].clientX;touchY=e.touches[0].clientY},{passive:true});
+by('home').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>64&&Math.abs(dx)>1.6*Math.abs(e.changedTouches[0].clientY-touchY))perspective((slide+(dx>0?2:1))%3)},{passive:true});
+const picks=[-1,-1,0],revisions=[false,false],caseNotes=['','',''];
+const choices=[
+ [
+ ['Could editing Paper Flight allow it to be used for AI training? Drag the artwork to either destination to see which terms apply.',7,''],
+ ['For an ordinary cloud file, Adobe’s general terms exclude customer content from generative AI training. Verify which service and version applied to this illustrator.',6,'Cloud file selected. Check the service and applicable terms.'],
+ ['A separate Stock submission brings in the contributor agreement. Check the submission record and the licence before making any claim about this print.',6,'Stock submission selected. Request the licence and contribution record.']
+ ],
+ [
+ ['Widen the crop to simulate an AI extension. The supplier cites a management-system certificate but leaves the model unnamed. Is that enough to publish?',3,''],
+ ['The certificate cannot clear a particular image. Before release, identify the model provider, check the applicable contract and review image rights.',3,'Release requested with an unidentified model. Escalate the approval gap.'],
+ ['Keep the advert on hold. Ask the supplier for the model name and scope annex, then check the contract and rights to the final image.',3,'Hold pending model identification, scope and rights review.']
+ ],
+ [
+ ['This draft claims critics support the campaign and assumes consent. Select the two phrases to turn it into an invitation to challenge the evidence.',4,''],
+ ['The invitation now welcomes criticism. Does the second phrase still make a claim the campaign cannot substantiate?',4,'Participation language revised. The scope of the claim remains open.'],
+ ['The claim now invites scrutiny, but the first phrase still implies endorsement. Make participation voluntary and leave space for disagreement.',5,'The topic is open to scrutiny. Remove the endorsement assumption.'],
+ ['The revision invites critics to question the terms. Keep dissent on record. The Authors Guild and EFF provide separate policy perspectives, with no implied participation.',5,'Invitation revised to avoid endorsement and unqualified protection claims.']
+ ]
+];
+const titles=['Where does the <br><em>illustration go?</em>','Would you <em>release</em> <br>this advert?','What would you <br><em>challenge?</em>'];
+function response(){
+ const [txt,id,log]=choices[road][picks[road]+(road===2?0:1)];
+ const changed=caseNotes[road]!==log;caseNotes[road]=log;put('roadCopy',txt);
+ if(changed)syncRecords();
+ const ref=library[id-1];put('roadRef',ref.id+' · '+ref.title+' ↗');by('roadRef').dataset.ref=id;
+ if(typeof refreshCase==='function')refreshCase()
+}
+function perspective(i){
+ road=i;changeSlide(i);radio('.audience button',i);by('audienceBody').dataset.road=i;
+ all('.deskLive').forEach((box,j)=>box.hidden=i!==j);
+ by('ruling').hidden=i!==1;
+ put('roadLabel','0'+(i+1)+' / '+roles[i][3]);by('roadTitle').innerHTML=titles[i];put('toTask',['Watch the short ↗','Use the checklist ↗','Forum questions ↗'][i]);
+ response()
+}
+by('start').onclick=()=>{perspective(slide);scrollToID('perspectives')};
+bind('.audience button',perspective);
+const pf=by('paperFile'),bins=all('.slot');
+let drag;
+function drop(i){
+ picks[0]=i;radio('.slot',i);
+ pf.dataset.dock=i;put('dragHint',i===-1?'Drag the print or select a destination':i?'Stock submission · Try the cloud file':'Cloud file · Try a Stock submission');
+ response()
+}
+bind('.slot',drop);
+pf.onpointerdown=e=>{
+ if(e.button!==0||drag)return;
+ const r=pf.getBoundingClientRect();drag={id:e.pointerId,x:e.clientX,y:e.clientY,offset:r.x+r.width/2-pf.parentNode.getBoundingClientRect().x-pf.parentNode.clientWidth/2};
+ pf.setPointerCapture(e.pointerId);pf.classList.add('held')
+};
+pf.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag.id)return;
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ pf.style.transform='translate(-50%,-50%) translate('+(dx+drag.offset)+'px,'+dy+'px) scale(.81)';
+ const area=pf.parentNode.getBoundingClientRect(),rel=(e.clientX-area.left)/area.width;
+ drag.hit=rel<.41?0:rel>.59?1:-1;
+ bins.forEach((b,i)=>b.classList.toggle('near',drag.hit===i))
+};
+pf.onlostpointercapture=()=>{drag=null;pf.style.transform='';pf.classList.remove('held');bins.forEach(b=>b.classList.remove('near'))};
+pf.onpointerup=e=>{if(drag&&drag.id===e.pointerId&&drag.hit>=0)drop(drag.hit)};
+bind('#ruling button',i=>{picks[1]=i;radio('#ruling button',i);response()});
+function crop(){
+ const k=+by('frameWidth').value;
+ by('cropMask').style.setProperty('--inset',(24-k*.24)+'%');
+ by('frameWidth').setAttribute('aria-valuetext',k+'% of the simulated extension revealed');
+ by('cropMask').querySelector('span').textContent=k===0?'Initial crop':k===100?'Full mock-up':'Extended crop'
+}
+by('frameWidth').oninput=crop;crop();
+function mark(){
+ const [a,b]=revisions;picks[2]=Number(a)+2*Number(b);
+ put('textA',a?'We invite questions about':'Our critics endorse');
+ put('textB',b?'how we record consent.':'our claim that every use is authorised.');
+ ['textA','textB'].forEach((key,i)=>by(key).setAttribute('aria-pressed',revisions[i]));
+ put('editCount',revisions.filter(Boolean).length+' / 2');put('editGuide',a&&b?'Revised invitation · Select again to undo':'Revise the underlined phrases');
+ if(road===2)response()
+}
+bind('#draftStatement button',i=>{revisions[i]=!revisions[i];mark()});by('undoDraft').onclick=()=>{revisions.fill(false);mark()};mark();
+by('toTask').onclick=()=>road===0?screenFilm(1):scrollToID(road===1?'checklist':'forum');
+by('toRecord').onclick=()=>openCase(road);
+
+const segments=[
+ [41,'Pragmatic Middle','#b6321c','Lead with a specific use case. Let the reader check the terms behind a claim.'],
+ [25,'AI Champions','#22445e','Invite experienced users to demonstrate one workflow and disclose its limits.'],
+ [24,'Enthusiastic Converts','#1b6657','Pair a first-hand story with an explanation of how to check the model and source material.'],
+ [10,'Deliberate Skeptics','#684037','Give critics a way to challenge the evidence without asking them to endorse AI.']
+];
+by('segments').innerHTML=segments.map(([p,t,c])=>'<button aria-label="'+t+' '+p+'%" style="flex-grow:'+p+';--paint:'+c+'">'+p+'%</button>').join('');
+by('legend').innerHTML=segments.map(([,t,c])=>'<button style="--paint:'+c+'">'+t+'</button>').join('');
+function segment(i){
+ const [pct,label,colour,idea]=segments[i];radio('#legend button',i);radio('#segments button',i);
+ put('stat',pct+'%');by('stat').style.color=colour;put('segTitle',label);put('insight',idea)
+}
+bind('#segments button',segment);bind('#legend button',segment);segment(0);
+function sourceCard(i){
+ const d=library[i-1];
+ return '<article class="dialogCopy"><div class="eyebrow">'+d.id+' / '+d.kind+'</div><h3>'+d.title+'</h3><b>'+d.author+' · '+d.date+'</b><h4>What the source says</h4><p>'+d.claim+'</p><h4>Limits of the evidence</h4><p>'+d.limit+'</p><h4>Proposed next step</h4><p>'+d.action+'</p><a class="pill" href="'+d.url+'" target="_blank" rel="noopener noreferrer">Read original ↗</a></article>'
+}
+function source(i){show('Evidence library / Source note',sourceCard(i))}
+const selected=new Set();
+function count(){
+ put('match','Compare ('+selected.size+')');by('match').disabled=selected.size<2;by('clear').hidden=!selected.size;
+ all('.refRow input').forEach(el=>{el.checked=selected.has(+el.value);el.disabled=selected.size>=3&&!el.checked})
+}
+function refs(){
+ const f=by('filter').value,term=by('search').value.trim().toLowerCase();
+ let list=library.map((r,i)=>[r,i+1]).filter(([r])=>(!f||r.routes.includes(+f))&&Object.values(r).join(' ').toLowerCase().includes(term));
+ put('count',list.length+' of 7 sources · Select up to 3');
+ by('index').innerHTML=list.map(([d,i])=>'<div class="refRow"><button data-ref="'+i+'"><span class="mono">'+d.id+'</span><strong>'+d.title+'</strong><small>'+d.kind+' · '+d.date.slice(-4)+'</small><span>↗</span></button><label><input value="'+i+'" type="checkbox" aria-label="Compare '+d.id+'"> Select</label></div>').join('')||'<p>No matches. Try a broader search or another perspective.</p>';
+ count()
+}
+by('index').onchange=e=>{const c=e.target;if(c.checked)selected.add(+c.value);else selected.delete(+c.value);count()};
+by('match').onclick=()=>show('Compare evidence','<div class="columns">'+Array.from(selected).map(sourceCard).join('')+'</div>','wide');
+by('clear').onclick=()=>{selected.clear();count()};
+by('search').oninput=refs;by('filter').onchange=refs;refs();
+
+const scenarios=[
+ {issue:'Did editing my cloud file allow it to be used for training?',owner:'Creator relations, with Legal',due:'Review and reply by working day 10. Follow up on any missing submission records on working day 15.',refs:[6,7],stages:[
+ ['Identify the file.','An illustrator edited the folded-bird artwork Paper Flight in the cloud. We do not know whether the same work was contributed to Adobe Stock. That distinction changes which documents we need.','Record the service, upload date and any separate contribution. Omit the creator’s personal details.'],
+ ['Check both documents.','The June 2024 post explains Adobe’s position. Section 2.2(F) of the published general terms addresses ordinary customer content and the Stock exception. Neither document reveals this file’s history.','Check which version applied. If there was a submission, attach the relevant contributor agreement.'],
+ ['Keep the exception visible.','Proposed reply — Our general terms exclude ordinary cloud content from generative AI training. We still need to establish whether this illustration was separately submitted to Stock.','Creator relations should confirm the submission history with the artist. Keep the record open until the relevant terms are clear.']]},
+ {issue:'Can the retailer publish an AI-assisted product image?',owner:'Enterprise Relations, AI Governance and Legal',due:'Preliminary reply by working day 10. Recheck the scope annex and model on working day 15.',refs:[3,2,6],stages:[
+ ['Define the intended use.','A UK retailer wants to extend the background of a perfume advert. The brief names an editor but leaves the model provider unspecified.','Request the service, version, model provider and distribution context.'],
+ ['Separate three questions.','Enterprise adoption describes usage. A certification announcement concerns a management system. The contract and technical controls determine what a buyer can rely on in this workflow.','Request the actual scope annex and applicable terms. Check the position of any third-party model.'],
+ ['Leave the decision open.','Proposed reply — The available material confirms a company announcement about governance. We cannot yet establish how the proposed use falls within the certified scope or whether the image can be published.','The procurement lead should check the model and rights with Legal before approving publication.']]},
+ {issue:'Can a rights organisation challenge a claim without endorsing it?',owner:'Policy lead and independent forum moderator',due:'Initial reply by working day 10. Aim for a reply with evidence by day 20. Review unresolved points on working day 25.',refs:[4,5],stages:[
+ ['Record the exact challenge.','A participant asks whether a statement about responsible use addresses both creator consent and the public interest. Preserve their wording and ask what may be published.','Identify the disputed claim, source, date and publication permissions.'],
+ ['Distinguish the arguments.','The Authors Guild discusses contract language. EFF raises questions about copyright policy and access. They address different decisions and neither evaluates this campaign.','Invite each participant to supply contrary evidence. Record whether the disagreement concerns a fact or a policy preference.'],
+ ['Publish what remains open.','Proposed reply — We will separate the contractual question from the public-policy question and invite an independent review. Participation conveys no endorsement. We have yet to resolve how to balance access and consent.','Publish the reasons for any omissions. Ask an independent reviewer to assess usefulness and assign the next review date.']]}
+];
+const modelRecords=scenarios.map(s=>JSON.parse(JSON.stringify(s)));
+function syncRecords(){
+ const c=scenarios[0]=JSON.parse(JSON.stringify(modelRecords[0])),e=scenarios[1]=JSON.parse(JSON.stringify(modelRecords[1])),a=scenarios[2]=JSON.parse(JSON.stringify(modelRecords[2]));
+ if(picks[0]===0){
+  c.issue='Can my cloud illustration be used for AI training?';
+  c.stages=[
+   ['Keep the file in context.','In this scenario, the illustrator saved Paper Flight in a private cloud workspace and made no Stock submission. The team still needs to identify the account type and service.','Check the service, date of use and any agreement that takes precedence.'],
+   ['Find the applicable clause.','Adobe’s general terms address ordinary customer content in section 2.2(F). The 2024 statement explains why the company changed its wording.','Match the account to the correct version of the terms. Check if product-specific provisions apply.'],
+   ['Explain the limit.','Proposed reply — For this cloud-only example, Adobe’s general terms exclude ordinary customer content from generative AI training. We are checking which agreement applied to the account.','Send the illustrator the relevant clause and record any remaining factual uncertainty.']
+  ]
+ }else if(picks[0]===1){
+  c.issue='What changes when I submit Paper Flight to Adobe Stock?';
+  c.stages=[
+   ['Trace the contribution.','The illustrator worked in the cloud, then submitted the same artwork to Stock. The two actions involve different terms.','Find the contribution date and retrieve the version of the contributor agreement in force on that date.'],
+   ['Locate the separate agreement.','Section 2.2(F) flags the Stock exception. The 2024 announcement provides context. Neither document shows which licence the illustrator accepted.','Request the relevant agreement and the submission record. Do not infer the scope of a licence from the illustration alone.'],
+   ['Keep the licence question open.','Proposed reply — Your Stock submission requires a separate check. We need to confirm the agreement you accepted and what it covered before answering the training question.','Creator relations should return with the applicable text and explain any unresolved uses.']
+  ]
+ }
+ if(picks[1]===0){
+  e.issue='Can the proposed release go ahead without the model name?';
+  e.stages[0]=['Flag the missing evidence.','The retailer wants to publish. An AI management-system announcement alone cannot establish which model extended the advert or what its contract covers.','Pause release and assign a procurement lead to request model details, scope evidence and a rights review.']
+ }else if(picks[1]===1){
+  e.issue='What would justify lifting the hold on the advert?';
+  e.stages[0]=['Define the release criteria.','The retailer has held the advert. Link the proposed use to a named service, model provider and contract before asking the internal reviewer to decide.','Attach the scope annex, product-specific terms and image rights evidence to the review.']
+ }
+ if(picks[2]){
+  let text=by('textA').textContent+' '+by('textB').textContent;
+  a.issue='How should the campaign present independent scrutiny?';
+  a.stages[0]=['Read the revised draft.','The illustrative invitation now reads “'+text+'”',picks[2]===3?'Ask critics which evidence would let them test the consent process. Keep the right to publish dissent explicit.':'Revise the other underlined phrase before releasing the invitation.'];
+  a.stages[2]=['Publish a review route.','Proposed reply — We invite questions about how consent is recorded. Rights organisations may publish independent criticism. Participation conveys no endorsement.','Log disputed uses, attach supporting documents and publish the next review point.']
+ }
+ if(road===current)setCase(current)
+}
+
+let current=0,step=0;const drafts=['','',''];
+function stage(n){
+ step=n;radio('.steps button',n);['stageTitle','finding','nextAction'].forEach((id,j)=>put(id,scenarios[current].stages[n][j]));put('advance',n===2?'Restart ↺':'Next stage →')
+}
+function refreshCase(){
+ const summary=caseNotes[current];
+ by('caseNote').hidden=!summary;
+ put('caseNote',summary?'Your decision · '+summary:'')
+}
+function setCase(n){
+ drafts[current]=by('question').value;current=n;by('question').value=drafts[n];radio('.cases button',n);put('draftLabel','Draft for '+scenarios[n].owner);
+ refreshCase();const s=scenarios[n];put('docketID','Demo 00'+(n+1)+'   /   Open question');['issue','owner','due'].forEach(id=>put(id,s[id]));
+ by('caseRefs').innerHTML=s.refs.map(i=>'<button data-ref="'+i+'">'+library[i-1].id+' ↗</button>').join('');
+ by('question').placeholder=['Which terms apply to my illustration?','Which model is covered?','Who can challenge this decision?'][n];stage(0)
+}
+function openCase(i){setCase(i);scrollToID('ledger')}
+bind('.cases button',setCase);bind('.steps button',stage);by('advance').onclick=()=>stage((step+1)%3);setCase(0);perspective(0);
+by('saveCase').onclick=()=>{
+ const s=scenarios[current],text=['TRUST IN PRACTICE  /  Demonstration only','Open case 00'+(current+1),s.issue,...(caseNotes[current]?['Your decision · '+caseNotes[current]]:[]),s.owner,s.due,...s.stages.map(row=>row.join('\n')), ...s.refs.map(i=>library[i-1].id+' '+library[i-1].url)].join('\n\n');
+ const a=document.createElement('a'),u=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));a.download='Example-'+(current+1)+'.txt';a.href=u;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)
+};
+by('local').onsubmit=e=>{
+ e.preventDefault();const draft=by('question').value.trim();if(!draft){by('question').focus();return}
+ const s=scenarios[current];show('Local draft / Not submitted','<div class="dialogCopy"><h3 id="draftText"></h3><h4>Suggested recipient</h4><p>'+s.owner+'</p><h4>Questions to clarify first</h4><p>'+s.stages[0][2]+'</p><h4>Proposed follow-up</h4><p>'+s.due+'</p><br><button id="returnRoute" class="pill">Review this case ↑</button></div>');put('draftText',draft);by('returnRoute').onclick=()=>{modal.close();openCase(current)}
+};
+const publications=[['creator','Creator panel open call'],['enterprise','Enterprise review sheet'],['forum','Assurance Forum invitation']];
+by('downloads').innerHTML=publications.map(([f,t])=>'<figure><button aria-label="Preview '+t+'"><img loading="lazy" width="900" height="1273" style="height:auto" src="'+media(f+'.jpg')+'" alt="'+t+'"></button><figcaption>'+t+file(f+'.pdf','PDF ↓')+'</figcaption></figure>').join('');
+bind('#downloads button',i=>{let [f,t]=publications[i];show(t,'<div class="preview"><img alt="'+t+'" src="'+media(f+'.jpg')+'">'+file(f+'.pdf','Download fillable PDF ↓','pill')+'</div>')});
+const prints=['Creator Voice poster','Enterprise evidence post','Assurance Forum invitation','Accountability update'];
+by('prints').innerHTML=prints.map((t,i)=>'<button><img alt="" loading="lazy" src="'+media('print-'+i+'.png')+'">'+t+' ↗</button>').join('');
+bind('#prints button',i=>show('Concept / '+prints[i],'<div class="preview"><img src="'+media('print-'+i+'.png')+'" alt="'+prints[i]+'">'+file('print-'+i+'.png','Save artwork ↓','pill')+'</div>'));
+const checks=[
+ ['Identify the service and model','Which provider and version will the editor use? The brief leaves the model open.'],
+ ['Locate the dated policy','Record the effective date and request the version governing the planned work.'],
+ ['Check the certification scope','Ask for the certificate and scope annex. Which controls cover this service?'],
+ ['Separate contracts from safeguards','Compare the contractual protections and technical safeguards. Which risks stay with the retailer?'],
+ ['Assign outstanding questions','Name an internal reviewer for every unresolved issue and agree a review date.']
+];
+by('checks').innerHTML=checks.map(([t])=>'<label><input type="checkbox">'+t+'</label>').join('');
+function checked(){
+ const fields=all('#checks input'),i=fields.findIndex(el=>!el.checked);
+ put('checkHint',fields.filter(el=>el.checked).length+' / 5 reviewed. '+(i===-1?'The model remains unconfirmed. Escalate the question before publication.':checks[i][1]))
+}
+by('checks').onchange=checked;by('reset').onclick=()=>{all('#checks input').forEach(el=>el.checked=false);checked()};checked();
+const questions=[
+ ['Who decides what gets published?','Request the inclusion criteria, excluded counts and the reasons for any omissions. Ask an independent reviewer to inspect disputed cases.'],
+ ['Can participants disagree publicly?','Protect publication rights. Keep dissent visible and seek separate permission to display a participant’s logo.'],
+ ['What happens if evidence is missing?','Identify the missing document, responsible role and review date. Keep the entry open.']
+];
+by('challenges').innerHTML=questions.map(([t])=>'<button>'+t+'</button>').join('');
+function moderate(i){radio('#challenges button',i);put('answer',questions[i][1])}
+bind('#challenges button',moderate);moderate(0);
+const plan=[
+ ['Listen before launch','Survey creators and enterprise decision-makers before exposure. Recruit a 24-person creator panel and invite 12 US–UK digital-rights organisations.'],
+ ['Publish the first questions','Begin moderated listening sessions. Release creator stories and put outstanding questions into a monthly Ledger update.'],
+ ['Open the Transparency Hub','Publish the first evidence brief. Link each governance claim to its source, effective date and applicable scope.'],
+ ['Check understanding','Complete four creator listening sessions across months 2–4. Repeat the survey. Offer a common evidence pack and two technical briefings to at least six participating rights organisations.'],
+ ['Hold the Assurance Forum','Invite independent scrutiny at a hybrid forum. Publish dissent and record a proposed owner and review date for every substantive unanswered question.'],
+ ['Report back','Repeat the survey, review the Ledger and publish completed actions, open investigations and decisions that still require organisational change.']
+];
+$('.timeline').innerHTML=plan.map((_,i)=>'<button aria-label="Month '+(i+1)+'">M<span>onth </span>0'+(i+1)+'</button>').join('');
+function month(i){radio('.timeline button',i);by('phase').innerHTML='<b>'+plan[i][0]+'</b><p>'+plan[i][1]+'</p>'}
+bind('.timeline button',month);month(0);
+function compute(){
+ const n=+by('n').value;by('k').max=n;by('k').disabled=!n;const k=+by('k').value;
+ put('den',n);put('num',k);put('ratio',n?(100*k/n).toFixed(1)+'%':'N/A');
+ put('result',!n?'No published cases. Report the count and leave the rate undefined.':k>=.75*n?'Threshold met in this example. Ask independent reviewers whether the replies addressed the issues raised.':'Below target. Review the '+(n-k)+' late, incomplete or outstanding '+(n-k===1?'case':'cases')+' and assign follow-up.')
+}
+by('n').oninput=by('k').oninput=compute;
+by('restore').onclick=()=>{by('n').value=8;by('k').max=8;by('k').value=6;compute()};compute();
+
+const mainChapters=[[0.0, 9.708, "Every creation begins with a human decision. Artificial intelligence can extend what we make, but it raises questions about responsibility."], [9.708, 18.542, "For a creator, the question is personal. How is my work used? Who can explain the rules? What happens when I disagree?"], [18.542, 29.375, "For an enterprise, adoption is not assurance. A credible decision requires model-specific evidence, clear commitments and an explanation of their limits."], [29.375, 38.96, "For rights advocates, dialogue must not depend on endorsement. Different views deserve a route to challenge evidence and request a response."], [38.96, 49.63, "The proposed accountability ledger connects a question to its supporting evidence, a responsible team and a review date. Unresolved issues remain visible."], [49.63, 58.625, "Trust is not a promise. It is a practice. Choose your perspective, examine the evidence and follow the proposed response."]];
+const filmData=[
+ {title:'Trust in Practice',file:'trust-in-practice.mp4',caption:'main.vtt',text:'main.txt',labels:['A mark on paper','Editing and consent','Scope and limits','Independent voices','The open record','Trust in practice'],chapters:mainChapters,desc:'Synthetic English narration with music. The artwork and governance examples are illustrative.'},
+ {title:'In Their Own Words',file:'creator.mp4',caption:'creator.vtt',text:'transcript.txt',labels:['The question','Company statement','Stock submission','The open record','Creator Voice'],chapters:[
+ [0,5,'Illustrator — If I edit this illustration in the cloud, can it be used to train a model?'],
+ [5,12,'Specialist — In June 2024, Adobe said it does not train generative AI on customer content.'],
+ [12,20,'Specialist — Contributing work to Adobe Stock involves separate terms. Check the agreement for this file and the service you used.'],
+ [20,26,'Illustrator — I’ll open the Ledger, check which policy applies and see who will review the question.'],
+ [26,30,'Creator Voice — Ask a question. Follow the response.']],desc:'A scripted scenario with synthetic voices, original music and on-screen English dialogue. No interview took place.'}
+];
+function screenFilm(i){
+ const f=filmData[i],chap=f.chapters;
+ show('Film 0'+(i+1)+' / '+f.title,'<div class="movie"><video controls playsinline preload="metadata" aria-label="'+f.title+'" src="'+media(f.file)+'"'+(i?'':' poster="'+media('main.jpg')+'"')+'></video><div class="chapters">'+f.labels.map((l,j)=>'<button><span>00:'+String(Math.floor(chap[j][0])).padStart(2,'0')+'</span>'+l+'</button>').join('')+'</div></div><div class="actions"><button class="pill small" id="filmNext"></button>'+file(f.file,'MP4 ↓')+file(f.caption,'Captions ↓')+file(f.text,'Transcript ↓')+'</div><details><summary>English transcript</summary><p>'+f.desc+'</p>'+chap.map(r=>'<p>'+r[2]+'</p>').join('')+'</details>','theatre');
+ const v=$('.movie video');v.onended=()=>{if(modal.open)by('filmNext').focus({preventScroll:true})};
+ if(!i){const t=document.createElement('track');t.kind='captions';t.label='English';t.srclang='en';t.src=media(f.caption);t.default=true;v.append(t)}
+ function play(){v.play().catch(()=>{})}
+ function update(){
+  const j=Math.max(0,chap.findLastIndex(r=>v.currentTime>=r[0]));
+  all('.chapters button').forEach((b,k)=>{if(k===j)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+  const dest=i?0:Math.max(0,j-1);
+  put('filmNext',(i?'Creator record':['Creator rights','Creator rights','Enterprise review','Public scrutiny','Response process','Evidence library'][j])+' ↗');
+  by('filmNext').onclick=()=>{modal.close();if(i||j===4)openCase(0);else if(j===5)scrollToID('evidence');else{perspective(dest);scrollToID('perspectives')}}
+ }
+ bind('.chapters button',j=>{v.currentTime=chap[j][0];update();play()});v.ontimeupdate=update;update();play()
+}
+document.addEventListener('click',e=>{
+ const target=e.target.closest('[data-ref],[data-film],[data-case]');if(!target)return;
+ const d=target.dataset;if(d.ref)source(+d.ref);else if(d.film!==undefined)screenFilm(+d.film);else openCase(+d.case)
+});
+by('credits').onclick=()=>show('Research and production','<div class="dialogCopy"><h3>Reading the evidence</h3><p>Public material reviewed on 13 December 2026. The survey covers three countries. The proposed pilot covers two. Dates identify the sources used in the proposal. Policies may change.</p><ol>'+library.map(r=>'<li><a href="'+r.url+'" target="_blank" rel="noopener noreferrer">'+r.author+' ('+r.date+'). '+r.title+' ↗</a></li>').join('')+'</ol><div class="actions">'+file('sources.txt','Source notes ↓')+file('attitudes.csv','Chart data ↓')+'</div><h4>Production</h4><p>Independent academic concept for IOM307. AI helped develop the writing, images, code and media. Three five-second loops combine AI-generated scenes with animated paper, light and sound waves. The main film follows a ribbon through six 3D scenes. The creator episode features the original Paper Flight illustration. All roles are scripted. The product advert and the extension of its background are simulated.</p><p>Synthetic voices from Kokoro-82M v1.0 include af_heart (narrator), af_bella (illustrator) and am_michael (specialist). No Adobe spokesperson took part.</p>'+file('narration.md','Voice credits ↓')+'<h4>Privacy</h4><p>Drafts and simulator settings stay in the current page. The demonstration has no submission service. PDF viewers may save entries in your local copy. Linked publishers and the hosting service have their own privacy practices.</p></div>');
+function deepLink(){
+ const key=location.hash.slice(1);
+ if(['checklist','forum','draft','gallery'].includes(key))by(key).open=true;
+ if(['creators','enterprise','advocacy'].includes(key)){perspective(['creators','enterprise','advocacy'].indexOf(key));by('perspectives').scrollIntoView()}
+ if(key==='film'||key==='creator-film')screenFilm(key==='film'?0:1)
+}
+window.addEventListener('hashchange',deepLink);deepLink();
+
+</script>
+</body></html>
+

@@ -1,0 +1,37 @@
+Trust in Practice | Reading list
+Public sources reviewed 13 December 2026
+
+E-01   Adobe Labs (June 2026). How creatives are thinking about AI.
+https://www.adobe.com/ai/research/202606/how-creatives-are-thinking-about-ai.html
+Adobe worked with Bond Brand Loyalty. The Directions Group surveyed nearly 2,000 creatives across the US, UK and Japan. The largest of four attitude segments, the Pragmatic Middle, accounted for 41%.
+The segments describe attitudes towards creative AI. They cannot establish trust in Adobe or serve as a baseline for the proposed US–UK pilot.
+
+E-02   Adobe (11 September 2025). Enterprise adoption of Adobe AI.
+https://news.adobe.com/news/2025/09/global-enterprises-embrace-adobe-ai-innovations-power-growth
+Adobe reported that nearly 90% of its top 50 enterprise accounts had adopted at least one AI-first offering. The release includes selected customer comments.
+Adobe does not explain how it ranked these accounts. Usage alone cannot establish confidence in governance or quantify the benefits for other customers.
+
+E-03   Rahat Sethi, Adobe (1 December 2026). AI management-system certification.
+https://blog.adobe.com/security/adobe-achieves-iso-iec-42001-certification-for-ai-governance
+Adobe announced ISO/IEC 42001 certification of its AI management system within a defined scope.
+This review covers the company announcement. The certificate and its scope annex have not been independently examined. No specific output has been cleared for use.
+
+E-04   Authors Guild (29 April 2026). AI clauses in publishing contracts.
+https://authorsguild.org/news/authors-guild-releases-new-ai-model-clauses-and-issues-updates/
+The Authors Guild proposes express authorisation for AI training rights in book publishing agreements.
+The clauses concern publishing contracts. They cannot establish which terms apply to a stock illustration or how Adobe handled a particular file.
+
+E-05   Electronic Frontier Foundation (2025). Copyright and generative AI regulation.
+https://www.eff.org/wp/eff-transition-memo-incoming-trump-administration
+In its US transition memorandum, EFF asks policymakers to consider the effects of copyright and licensing rules on research, speech and competition.
+The memo addresses public policy. It does not assess Adobe or imply a direct dispute with the Authors Guild.
+
+E-06   Adobe (Effective 3 October 2025). General Terms of Use · §2.2(F).
+https://www.adobe.com/legal/terms.html
+Section 2.2(F) excludes ordinary local and cloud content from generative AI training. A submission to Adobe Stock is governed by a separate contributor agreement.
+File history, product-specific terms and separately negotiated agreements matter. Reading the general terms cannot establish how a particular file was handled.
+
+E-07   Scott Belsky and Dana Rao, Adobe (10 June 2024). Updating Adobe’s Terms of Use.
+https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use
+Adobe explained planned revisions to its terms and distinguished ordinary customer content from licensed material, including Adobe Stock.
+This is a dated communication about policy. It does not by itself determine the terms governing a later use.

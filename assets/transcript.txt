@@ -1,0 +1,26 @@
+TRUST IN PRACTICE
+Creator Voice  /  In Their Own Words  /  Film 01
+
+A scripted academic campaign film. No interview took place.
+An original instrumental score plays throughout. The scripted dialogue uses synthetic voices and on-screen English captions.
+
+00:00–00:05   Illustrator
+If I edit this illustration in the cloud, can it be used to train a model?
+
+00:05–00:12   Specialist
+In June 2024, Adobe said it does not train generative AI on customer content.
+
+00:12–00:20   Specialist
+Contributing work to Adobe Stock involves separate terms. Check the agreement for this file and the service you used.
+
+00:20–00:26   Illustrator
+I’ll open the Ledger, check which policy applies and see who will review the question.
+
+00:26–00:30   Creator Voice
+Ask a question. Follow the response.
+
+Source
+Belsky, S. and Rao, D. (2024) Updating Adobe’s Terms of Use, 10 June.
+https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use
+
+The policy statement is attributed to Adobe as of June 2024. The example Ledger entry and its owner are illustrative.
